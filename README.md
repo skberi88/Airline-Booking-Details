@@ -3,7 +3,7 @@ This project simulates a simple airline reservation system where users can view 
 
 ---
 
-## 🚀 Features
+🚀 Features
 - View available flights with **Economy** and **Business** class seats.
 - Book a ticket by entering passenger details.
 - **Two seat classes**:  
@@ -16,7 +16,7 @@ This project simulates a simple airline reservation system where users can view 
 
 ---
 
-## 🛠️ Tech Stack
+🛠️ Tech Stack
 - **Language**: C++  
 - **Concepts Used**:  
   - OOP (Classes & Objects)  
@@ -26,10 +26,6 @@ This project simulates a simple airline reservation system where users can view 
 
 ---
 
-## 📂 Project Structure
+📂 Project Structure
 - `AirlineBooking.cpp` → Main source code.
 - `README.md` → Project documentation.
-
-
-## 📸 Sample Run
-
